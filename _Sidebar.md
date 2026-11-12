@@ -1,7 +1,7 @@
 ## For users
 
-- [Getting started](Getting-started)
-- [Convert and compress files](Convert-and-compress)
-- [Troubleshooting and FAQ](Troubleshooting)
+- [Getting started](Getting-Started)
+- [Convert and compress files](Convert-and-compress-files)
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 
 ## For developers
